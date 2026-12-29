@@ -1,5 +1,7 @@
 # Blinkpress
 
+[Try the print studio](https://pmn123.github.io/demo-lab/blinkpress/). Watch the ink roller lay down a new layer, or enable reduced motion for an immediate print. The number on each print identifies its ink and four design choices.
+
 Make a coastal postcard in four presses. Choose a sky, shore, boat or whale, and something in the air. Three inks bring the total to 243 designs. The studio draws the artwork in Canvas and lets you download the finished PNG.
 
 ## Try it

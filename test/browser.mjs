@@ -23,6 +23,7 @@ try {
     await page.goto(origin);
     assert.equal(await page.locator('#options button').count(), 3);
     assert.equal(await page.evaluate(() => document.body.scrollWidth <= innerWidth), true);
+    assert.equal(await page.locator('#folio').textContent(), '001');
     await page.click('#how');
     await page.keyboard.press('Escape');
     await page.click('#scan');
@@ -35,7 +36,10 @@ try {
     const download = page.waitForEvent('download');
     await page.click('#save');
     assert.equal((await download).suggestedFilename(), 'blinkpress-postcard.png');
+    assert.equal(await page.locator('#proofs span').count(), 4);
+    assert.equal(await page.locator('#folio').textContent(), '010');
     await page.click('#undo');
+    assert.equal(await page.locator('#proofs span').count(), 3);
     assert.equal(await page.locator('#number').textContent(), 'Layer 4 of 4');
     await page.click('#reset');
     assert.equal(await page.locator('#number').textContent(), 'Layer 1 of 4');
