@@ -1,0 +1,14 @@
+{
+  "name": "blinkpress",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A single-switch practice studio for drawing and saving a coastal postcard",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test --test-concurrency=1 test/*.test.mjs"
+  }
+}
